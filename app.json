@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Brandvaro CRM",
+    "slug": "brandvaro-crm",
+    "scheme": "brandvaro",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#07080c",
+    "primaryColor": "#d1a64a",
+    "ios": {
+      "bundleIdentifier": "com.brandvaro.crm",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.brandvaro.crm",
+      "softwareKeyboardLayoutMode": "pan",
+      "permissions": []
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      ["expo-splash-screen", { "backgroundColor": "#07080c" }]
+    ]
+  }
+}

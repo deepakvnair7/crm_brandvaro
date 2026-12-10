@@ -17,7 +17,7 @@ export async function shareCSV(filename, text) {
   const file = new File(Paths.cache, filename);
   file.create({ overwrite: true });
   // The byte-order mark makes Excel open the file as UTF-8.
-  await file.write(`﻿${text}`, { encoding: 'utf8' });
+  await file.write(`\uFEFF${text}`, { encoding: 'utf8' });
   await Sharing.shareAsync(file.uri, { mimeType: 'text/csv', dialogTitle: filename, UTI: 'public.comma-separated-values-text' });
 }
 
